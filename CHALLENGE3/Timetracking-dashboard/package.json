@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
 
-  "homepage": "https://kb-dev-sketch.github.io/challenge3",
+  "homepage": "https://kb-dev-sketch.github.io/challenge3/",
 
   "scripts": {
     "dev": "vite",
