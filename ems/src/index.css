@@ -1,0 +1,14 @@
+@tailwind base ;
+@tailwind components;
+@tailwind utilities;
+
+*color{
+    color:white;
+}
+body{
+    background-color:black;
+    
+}
+#tasklist::-webkit-scrollbar{
+    display:none;
+}
